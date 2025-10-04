@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steps Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <form class="steps-form" id="steps-form">
+        <div class="form-group">
+            <label for="date-input">Дата (ДД.ММ.ГГ)</label>
+            <input type="text" id="date-input" required pattern="\d{2}\.\d{2}\.\d{4}">
+        </div>
+        <div class="form-group">
+            <label for="km-input">Пройдено км</label>
+            <input type="number" id="km-input" step="0.1" required>
+        </div>
+        <button type="submit">OK</button>
+    </form>
+
+    <div class="records-container">
+        <div class="records-header">
+            <span>Дата (ДД.ММ.ГГ)</span>
+            <span>Пройдено км</span>
+            <span>Действия</span>
+        </div>
+        <div class="records-list" id="records-list">
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
